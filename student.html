@@ -1,0 +1,343 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Students | Dayspring Academy</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+    <p>✦ DAYSPRING ACADEMY ✦</p>
+    <p>Building Brighter Futures Since 2000</p>
+</div>
+
+
+<!-- HEADER -->
+<header class="header">
+
+    <div class="logo">
+
+        <img src="images/Screenshot 2026-11-28 155030.png"
+             alt="Dayspring Academy Logo">
+
+        <div>
+            <h2>DAYSPRING</h2>
+            <span>ACADEMY</span>
+        </div>
+
+    </div>
+
+    <button class="menu-toggle"
+            id="menuToggle"
+            aria-label="Toggle navigation"
+            aria-expanded="false">
+        ☰
+    </button>
+
+    <nav id="mainNav">
+
+        <a href="index.html">Home</a>
+
+        <a href="about.html">About</a>
+
+        <a href="student.html" class="active">Student</a>
+
+        <a href="admission.html">Admission</a>
+
+        <a href="contact.html">Contact</a>
+
+    </nav>
+
+</header>
+
+
+<main>
+
+    <!-- STUDENT PAGE BANNER -->
+    <section class="page-banner">
+
+        <span>✦ OUR SCHOOL COMMUNITY ✦</span>
+
+        <h1>
+            Our
+            <span class="gradient-text">Students</span>
+        </h1>
+
+        <p>
+            Celebrating the young minds and future leaders
+            of Dayspring Academy.
+        </p>
+
+    </section>
+
+
+    <!-- STUDENT REGISTER -->
+    <section class="section-padding students-section">
+
+        <div class="section-title">
+
+            <span>DAYSPRING ACADEMY STUDENT REGISTER</span>
+
+            <h2>
+                SS2 Student
+                <span class="gradient-text">Information</span>
+            </h2>
+
+            <p>
+                Official register of our Senior Secondary School 2 students.
+            </p>
+
+        </div>
+
+
+        <!-- STATISTICS -->
+        <div class="student-statistics">
+
+            <div class="stat-box">
+
+                <span class="stat-icon">♙</span>
+
+                <h2 id="totalStudents">20</h2>
+
+                <p>Total Students</p>
+
+            </div>
+
+
+            <div class="stat-box male-stat">
+
+                <span class="stat-icon">♂</span>
+
+                <h2 id="maleStudents">12</h2>
+
+                <p>Male Students</p>
+
+            </div>
+
+
+            <div class="stat-box female-stat">
+
+                <span class="stat-icon">♀</span>
+
+                <h2 id="femaleStudents">8</h2>
+
+                <p>Female Students</p>
+
+            </div>
+
+
+            <div class="stat-box">
+
+                <span class="stat-icon">✦</span>
+
+                <h2>SS2</h2>
+
+                <p>Class Level</p>
+
+            </div>
+
+        </div>
+
+
+        <!-- TABLE -->
+        <div class="student-table-card">
+
+            <div class="table-header">
+
+                <div>
+
+                    <span class="small-heading">
+                        ACADEMIC REGISTER
+                    </span>
+
+                    <h3>Senior Secondary School 2</h3>
+
+                    <p>Dayspring Academy</p>
+
+                </div>
+
+                <span class="table-badge">
+                    20 STUDENTS
+                </span>
+
+            </div>
+
+
+            <!-- SEARCH -->
+            <div class="student-search-area">
+
+                <input
+                    type="search"
+                    id="studentSearch"
+                    placeholder="Search student by name, gender or class..."
+                    aria-label="Search students"
+                >
+
+            </div>
+
+
+            <div class="table-scroll">
+
+                <table class="student-table">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>S/N</th>
+
+                            <th>STUDENT NAME</th>
+
+                            <th>GENDER</th>
+
+                            <th>AGE</th>
+
+                            <th>CLASS</th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody id="studentRows">
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+
+            <div class="table-footer">
+
+                <p id="studentCount">
+                    Showing 20 students
+                </p>
+
+                <p>
+                    DAYSPRING ACADEMY • SS2
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- STUDENT GALLERY -->
+    <section class="student-gallery section-padding">
+
+        <div class="section-title">
+
+            <span>OUR LEARNING COMMUNITY</span>
+
+            <h2>
+                Young Minds,
+                <span class="gradient-text">Bright Futures.</span>
+            </h2>
+
+            <p>
+                Every student has the potential to become something great.
+            </p>
+
+        </div>
+
+
+        <div class="gallery-grid">
+
+            <img
+                src="images/Screenshot 2026-11-28 155225.png"
+                alt="Dayspring Academy students">
+
+            <img
+                src="images/Screenshot 2026-11-28 155306.png"
+                alt="Students learning in class">
+
+            <img
+                src="images/Screenshot 2026-11-28 155407.png"
+                alt="Smart classroom at Dayspring Academy">
+
+        </div>
+
+    </section>
+
+
+    <!-- CALL TO ACTION -->
+    <section class="home-cta">
+
+        <h2>
+            Every Child Deserves a Bright Future.
+        </h2>
+
+        <p>
+            Learn, Grow and Shine at Dayspring Academy.
+        </p>
+
+        <a href="admission.html" class="neon-button">
+            Explore Admission ↗
+        </a>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="footer-content">
+
+        <div>
+
+            <h2>DAYSPRING ACADEMY</h2>
+
+            <p>Learn, Grow and Shine.</p>
+
+            <p>Founded in 2000 by Mrs. Harry.</p>
+
+        </div>
+
+
+        <div>
+
+            <h3>Quick Links</h3>
+
+            <a href="index.html">Home</a>
+
+            <a href="about.html">About</a>
+
+            <a href="student.html">Student</a>
+
+            <a href="admission.html">Admission</a>
+
+            <a href="contact.html">Contact</a>
+
+        </div>
+
+    </div>
+
+
+    <p class="copyright">
+
+        © <span id="year"></span>
+        Dayspring Academy. All Rights Reserved.
+
+    </p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

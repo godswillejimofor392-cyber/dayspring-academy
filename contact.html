@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Dayspring Academy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="top-bar">
+    <p>✦ DAYSPRING ACADEMY ✦</p>
+    <p>We Would Love to Hear From You</p>
+</div>
+
+<header class="header">
+    <div class="logo">
+        <img src="images/Screenshot 2026-11-28 155030.png" alt="Logo">
+        <div><h2>DAYSPRING</h2><span>ACADEMY</span></div>
+    </div>
+
+    <button class="menu-toggle" id="menuToggle">☰</button>
+
+    <nav id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="student.html">Student</a>
+        <a href="admission.html">Admission</a>
+        <a href="contact.html" class="active">Contact</a>
+    </nav>
+</header>
+
+<main>
+
+<section class="page-banner">
+    <span>✦ LET'S CONNECT ✦</span>
+    <h1>Get In <span class="gradient-text">Touch.</span></h1>
+    <p>Have a question? We are happy to hear from you.</p>
+</section>
+
+<section class="section-padding contact-section">
+
+    <div class="contact-grid">
+
+        <div class="contact-information">
+            <span class="small-heading">CONTACT DAYSPRING ACADEMY</span>
+
+            <h2>Let's Start a <span class="gradient-text">Conversation.</span></h2>
+
+            <p>
+                Whether you are a parent, guardian or visitor,
+                feel free to contact Dayspring Academy for
+                enquiries about our school and admission.
+            </p>
+
+            <div class="contact-info-card">
+                <span>✉</span>
+                <div>
+                    <h3>Email Address</h3>
+                    <p>Add the school's email address</p>
+                </div>
+            </div>
+
+            <div class="contact-info-card">
+                <span>☎</span>
+                <div>
+                    <h3>Phone Number</h3>
+                    <p>Add the school's phone number</p>
+                </div>
+            </div>
+
+            <div class="contact-info-card">
+                <span>⌖</span>
+                <div>
+                    <h3>School Location</h3>
+                    <p>Add the school's address</p>
+                </div>
+            </div>
+
+            <img class="contact-image"
+                 src="images/Screenshot 2026-11-28 161405.png"
+                 alt="Dayspring Academy Director">
+        </div>
+
+        <div class="contact-form-container">
+
+            <h2>Send Us a Message</h2>
+            <p>Complete the form below.</p>
+
+            <form id="contactForm">
+
+                <label for="name">Full Name</label>
+                <input type="text" id="name"
+                       name="name" placeholder="Your full name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email"
+                       name="email" placeholder="Your email address" required>
+
+                <label for="subject">Subject</label>
+                <select id="subject" name="subject">
+                    <option>Admission Enquiry</option>
+                    <option>General Enquiry</option>
+                    <option>Student Information</option>
+                    <option>Other</option>
+                </select>
+
+                <label for="message">Your Message</label>
+                <textarea id="message" name="message"
+                          rows="6" placeholder="Write your message here..."
+                          required></textarea>
+
+                <button type="submit" class="neon-button form-button">
+                    Send Message ↗
+                </button>
+
+                <small>
+                    Your email application will open with the message
+                    prepared once the school's email is configured.
+                </small>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer class="footer">
+    <div class="footer-content">
+        <div>
+            <h2>DAYSPRING ACADEMY</h2>
+            <p>Learn, Grow and Shine.</p>
+        </div>
+
+        <div>
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="student.html">Student</a>
+            <a href="admission.html">Admission</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+
+    <p class="copyright">
+        © <span id="year"></span> Dayspring Academy. All Rights Reserved.
+    </p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
